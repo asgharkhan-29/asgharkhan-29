@@ -8,7 +8,7 @@ I enjoy learning new technologies, working on academic and personal projects, an
 
 🚀 About Me
 
-🎓 Computer Science Student
+🎓 Information Technology Student
 
 💻 Aspiring Full Stack Developer
 
